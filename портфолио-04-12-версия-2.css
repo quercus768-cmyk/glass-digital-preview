@@ -1,0 +1,3 @@
+.portfolio-extra-slides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.portfolio-extra-slides img{width:100%;height:auto;aspect-ratio:900/506;object-fit:contain}
+@media(max-width:760px){.portfolio-extra-slides{grid-template-columns:1fr;gap:16px;margin-top:24px}}

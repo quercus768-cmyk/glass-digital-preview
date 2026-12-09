@@ -1,0 +1,55 @@
+/* Согласованные поверхности и типографика главной. */
+body{font-family:'Ysabeau Infant',sans-serif;font-size:18px;line-height:1.51}
+h1,h2,h3,h4,.process-list strong{font-family:Ysabeau,sans-serif;font-weight:400;letter-spacing:0}
+body h1,body h2,body h3,body h4{font-family:Ysabeau,sans-serif;font-weight:400}
+.hero h1{font-size:clamp(44px,6vw,88px);line-height:1.05}
+.page-main h2{font-size:clamp(38px,5vw,74px);line-height:1.1}
+.page-main .pricing-preview h2{font-size:clamp(32px,3.8vw,54px)}
+.about-home::before,.process-home::before{background:linear-gradient(125deg,#b7c8db 0%,#dce4ec 37%,#b0c1d3 72%,#d1dce7 100%)}
+.services-section::before{background:radial-gradient(ellipse at 22% 0%,#e5ebf5 0%,transparent 55%),radial-gradient(ellipse at 96% 85%,#c2d0e5 0%,transparent 60%),linear-gradient(145deg,#c5d0e1 0%,#b7c3d7 58%,#aab9cf 100%)}
+.services-section,.about-home,.process-home,.services-section h2,.about-home h2,.process-home h2{color:#152c43}
+.service-hitarea{grid-column:span 2;display:flex;min-width:0}
+.services-section .direction-card{--service-surface:radial-gradient(ellipse at 5% 0%,#f0f4fc 0%,transparent 60%),linear-gradient(145deg,#e2eaf8 0%,#d4dff2 55%,#c4d2eb 100%);--service-edge:linear-gradient(135deg,#ffffff 0%,#ebf7ff 18%,#79d5fa 39%,#ad98f1 65%,#f6e8ff 82%,#79dce5 100%);width:100%;border:1.5px solid transparent;border-radius:4px;background-image:var(--service-surface),var(--service-edge);background-origin:padding-box,padding-box,border-box;background-clip:padding-box,padding-box,border-box;color:#14263f;box-shadow:inset 0 0 0 1px #ffffff60,inset 0 2px 6px #ffffff55,0 12px 25px #344d7930,0 0 8px #83d9ff99,0 0 16px #a38ce650;transition:box-shadow 180ms ease-out}
+.services-section .direction-card:focus-visible{outline:3px solid #0b1c36;outline-offset:4px}
+.services-section h2,.services-section .services-eyebrow,.services-section .services-intro{color:#0b1527}
+.services-section .direction-card h3,.services-section .direction-card p,.services-section .direction-card li{color:#14263f}
+.services-section .service-hitarea:nth-child(1) .direction-arrow,.services-section .service-hitarea:nth-child(1) li::marker{color:#006078}
+.services-section .service-hitarea:nth-child(2) .direction-arrow,.services-section .service-hitarea:nth-child(2) li::marker{color:#563895}
+.services-section .service-hitarea:nth-child(3) .direction-arrow,.services-section .service-hitarea:nth-child(3) li::marker{color:#765000}
+.services-section .service-hitarea:nth-child(4) .direction-arrow,.services-section .service-hitarea:nth-child(4) li::marker{color:#8b3368}
+.services-section .service-hitarea:nth-child(5) .direction-arrow,.services-section .service-hitarea:nth-child(5) li::marker{color:#006961}
+.services-section .service-hitarea:nth-child(6) .direction-arrow,.services-section .service-hitarea:nth-child(6) li::marker{color:#32682e}
+.direction-card h3,.direction-card p,.direction-card li{color:#152c43}
+.direction-card h3{font-size:clamp(27px,2.4vw,34px);line-height:1.1}
+.direction-copy{padding:26px}
+.direction-copy p{font-size:18px;line-height:1.4}
+.direction-copy ul{border-top:1px solid #8797a8;padding:22px 0 0 20px;margin-top:26px;font-size:16px;line-height:1.4}
+.direction-copy li::marker{color:var(--direction-accent)}
+.direction-card .direction-art{border-radius:0}
+.task-answer,.pricing-preview-card{border-radius:4px}
+.about-layout img{border-radius:4px}
+.process-row{display:grid;grid-template-columns:58px 1fr;gap:14px;border-top:1px solid #899caf;padding:24px 0}
+.process-row:last-child{border-bottom:1px solid #899caf}
+.process-row .process-number{font:400 32px Ysabeau,sans-serif}
+.process-row h3{font-size:27px;margin:0 0 8px;color:#152c43}
+.process-row p{margin:0;max-width:58ch}
+.portfolio-filters{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0}
+.portfolio-filters button,.portfolio-controls button{font:inherit;color:#d9eef8;background:#172d47;border:1px solid #6f9db6;border-radius:4px;padding:10px 15px;cursor:pointer}
+.portfolio-filters button[aria-pressed=true]{background:#b6dce9;color:#10273d}
+.portfolio-stage{position:relative;display:grid;place-items:center;perspective:1200px;min-height:580px;overflow:hidden}
+.portfolio-slide{grid-area:1/1;width:60%;padding:20px;border:1px solid transparent;border-radius:4px;background:linear-gradient(#1b334d,#1b334d) padding-box,linear-gradient(125deg,#5dc9ee,#667cf1,#b67eee,#31d4ca) border-box;transition:transform .25s ease;z-index:1}
+.portfolio-slide.is-previous{transform:translateX(-70%) rotateY(15deg) scale(.83);z-index:0}
+.portfolio-slide.is-next{transform:translateX(70%) rotateY(-15deg) scale(.83);z-index:0}
+.portfolio-slide img{display:block;width:100%;height:380px;object-fit:contain}
+.portfolio-slide .portfolio-covers,.portfolio-slide .portfolio-portraits{display:flex;gap:8px;overflow:hidden}
+.portfolio-slide .portfolio-covers img,.portfolio-slide .portfolio-portraits img{width:50%;min-width:0}
+.portfolio-slide h4{font-size:30px;margin:16px 0 4px}.portfolio-slide p{margin:6px 0}.portfolio-slide .portfolio-stat{font-size:25px}
+.portfolio-controls{display:flex;align-items:center;justify-content:center;gap:25px;margin-top:24px}.portfolio-controls[hidden]{display:none}.portfolio-controls button:disabled{opacity:.4;cursor:default}
+section[id]{scroll-margin-top:130px}
+:focus-visible{outline:3px solid #36d9e7;outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.service-hitarea:hover .direction-card{box-shadow:inset 0 0 0 1px #ffffff80,inset 0 2px 6px #ffffff70,0 14px 27px #344d793a,0 0 12px #83d9ffcc,0 0 22px #a38ce670}.service-hitarea:hover .direction-arrow{transform:none}}
+@keyframes service-nudge{0%,100%{transform:translateY(0)}40%{transform:translateY(-4px)}70%{transform:translateY(1px)}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.service-hitarea:hover .direction-card{animation:service-nudge 280ms ease-out 1}}
+@media(max-width:900px){.service-hitarea{grid-column:1}}
+@media(max-width:760px){.hero h1{font-size:clamp(40px,10vw,48px)}.page-main h2{font-size:clamp(36px,9vw,44px)}.direction-copy{padding:20px}.process-row{grid-template-columns:40px 1fr}.portfolio-stage{min-height:460px}.portfolio-slide{width:100%;padding:15px}.portfolio-slide img{height:250px}.portfolio-slide.is-previous,.portfolio-slide.is-next{display:none}}
+@media(prefers-reduced-motion:reduce){.services-section .direction-card{transition:none}}

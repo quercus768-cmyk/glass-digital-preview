@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 166" role="img" aria-label="Сайт на компьютере, планшете и телефоне">
+  <defs><linearGradient id="outline-color" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#47e5ff"/><stop offset=".48" stop-color="#75b7ff"/><stop offset="1" stop-color="#bb86ff"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#318eb0"/><stop offset=".52" stop-color="#135b8f"/><stop offset="1" stop-color="#082a59"/></linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2e9ec0"/><stop offset="1" stop-color="#071f4c"/></linearGradient>
+  </defs>
+  <g stroke="url(#outline-color)" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="22" y="9" width="194" height="106" rx="6" fill="url(#screen)"/>
+    <path d="M22 27h194" fill="none" stroke-width="2"/>
+    <rect x="37" y="37" width="75" height="46" rx="4" fill="url(#inner)"/>
+    <path d="M125 46h72M125 58h72M125 70h58M38 94h162" fill="none" opacity=".8"/>
+    <path d="M119 115v14M90 129h58" fill="none" stroke-width="2.5"/>
+    <rect x="181" y="46" width="73" height="83" rx="6" fill="#082c5a"/>
+    <rect x="189" y="57" width="57" height="58" rx="3" fill="url(#screen)"/>
+    <path d="M196 68h42M196 78h31M196 89h43" fill="none" opacity=".8"/>
+    <rect x="243" y="75" width="33" height="59" rx="5" fill="#082b58"/>
+    <rect x="248" y="82" width="23" height="40" rx="2" fill="url(#inner)"/>
+  </g>
+</svg>

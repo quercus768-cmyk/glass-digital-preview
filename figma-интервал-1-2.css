@@ -1,0 +1,89 @@
+/* Материалы утверждённой цветовой пробы, только для новой версии главной. */
+.page-main {
+  --gd-night:radial-gradient(ellipse at 2% 94%,#1b3c70 0%,#142e58 23%,transparent 62%),radial-gradient(ellipse at 99% 7%,#173c70 0%,#102952 29%,transparent 64%),linear-gradient(120deg,#091736 0%,#0a1a40 47%,#071333 100%);
+  --gd-ocean:radial-gradient(ellipse at 2% 0%,#80b0d244 0%,transparent 57%),radial-gradient(ellipse at 100% 100%,#638cb855 0%,transparent 66%),linear-gradient(125deg,#1c4378 0%,#28558a 44%,#36679b 100%);
+  --gd-pearl:radial-gradient(ellipse at 35% 0%,#f6f5f4 0%,#e8e9ec 24%,transparent 62%),radial-gradient(ellipse at 100% 100%,#b4bdc9 0%,#c1c8d1 28%,transparent 65%),linear-gradient(135deg,#d4d8de 0%,#e0e2e5 42%,#c9cfd6 75%,#b8c2ce 100%);
+  --gd-steel:radial-gradient(ellipse at 20% 0%,#e1e6ec 0%,#cdd7e2 24%,transparent 69%),radial-gradient(ellipse at 100% 100%,#91a5bd 0%,#a5b6c8 34%,transparent 75%),linear-gradient(135deg,#c6d1de 0%,#b8c5d5 45%,#a2b3c8 100%);
+  --gd-edge:linear-gradient(130deg,#dceeff 0%,#79cbe9 24%,#80a9d8 52%,#afc6e7 77%,#83cedd 100%);
+  --gd-figma-light:linear-gradient(51.24deg,#C1CDD7 1.14%,#FAFFFF 100.33%);
+  --gd-card-metal:linear-gradient(135deg,#EFF5F7 0%,#FAFFFF 24%,#E3EBEF 52%,#D8E1E7 80%,#CCD7DF 100%);
+  --gd-ink:#122541;
+}
+.gd-intro-zone,.gd-portfolio-zone,.gd-final-zone { background:var(--gd-night); }
+.gd-portrait-zone { background:var(--gd-pearl); }
+.gd-intro-zone>section,.gd-portfolio-zone>section,.gd-portrait-zone>section,.gd-final-zone>section { margin-top:0; }
+.about-home::before,.process-home::before { background:none; }
+.services-section::before { background:var(--gd-figma-light); left:50%; right:auto; width:100vw; transform:translateX(-50%); }
+.page-main .task-section .task-intro,.page-main .featured-subtitle { color:#fff; text-align:right; justify-self:end; margin-inline-start:auto; }
+.task-choice { border:1px solid #91b6e370; border-radius:4px; background:linear-gradient(112deg,#1d365bdd,#29496dc7 54%,#29466db8); box-shadow:inset 0 1px 0 #e6edff18; color:#f5f7ff; }
+.task-choice[aria-expanded=true] { border:1px solid transparent; background:linear-gradient(110deg,#2c5687,#3d6c9e 58%,#4777a6) padding-box,var(--gd-edge) border-box; box-shadow:0 0 9px #80c4ff55,inset 0 1px 4px #d5e8ff3b; }
+.task-answer { border:1.5px solid transparent; border-radius:4px; background-image:var(--gd-ocean),var(--gd-edge); background-origin:padding-box,padding-box,padding-box,border-box; background-clip:padding-box,padding-box,padding-box,border-box; box-shadow:0 10px 24px #080f353b,0 0 10px #87d0ff60,0 0 14px #83b9eb24,inset 0 1px 7px #d6ebff32; }
+.task-answer p:not(.task-answer-label){color:#fff}
+.task-answer-label {color:#b8efff}.task-answer a {color:#c4f2ff}
+.page-main .services-section .direction-card { --service-rim:linear-gradient(140deg,#f8fbff 0%,var(--rim-light) 19%,var(--rim) 48%,var(--rim-light) 72%,var(--rim) 100%); position:relative; isolation:isolate; border:2px solid transparent; border-radius:4px; background-image:var(--gd-card-metal),var(--service-rim); background-origin:padding-box,border-box; background-clip:padding-box,border-box; box-shadow:0 10px 24px #41546b30,0 2px 5px #52657920,inset 0 1px 3px #ffffff60; color:var(--gd-ink); }
+.direction-card[href='/websites/'] {--accent:#006078;--rim:#2899b6;--rim-light:#96d9ea;--hover-tint:#82cbdf}
+.direction-card[href='/presentations/'] {--accent:#55379b;--rim:#8b65cc;--rim-light:#c6b0ec;--hover-tint:#bea5e5}
+.direction-card[href='/ai-content/'] {--accent:#795200;--rim:#b68a34;--rim-light:#e4c67f;--hover-tint:#e3c47c}
+.direction-card[href='/neurophoto/'] {--accent:#8b3368;--rim:color-mix(in srgb,#8b3368 70%,white);--rim-light:color-mix(in srgb,#8b3368 35%,white);--hover-tint:color-mix(in srgb,#8b3368 40%,white)}
+.direction-card[href='/neurovideo/'] {--accent:#006961;--rim:color-mix(in srgb,#006961 70%,white);--rim-light:color-mix(in srgb,#006961 35%,white);--hover-tint:color-mix(in srgb,#006961 40%,white)}
+.direction-card[href='/ai-images/'] {--accent:#32682e;--rim:color-mix(in srgb,#32682e 70%,white);--rim-light:color-mix(in srgb,#32682e 35%,white);--hover-tint:color-mix(in srgb,#32682e 40%,white)}
+.page-main .services-section .direction-card .direction-arrow,.page-main .services-section .direction-card li::marker {color:var(--accent)}
+.page-main .services-section .direction-card::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; border-radius:2px; background:radial-gradient(ellipse 96% 65% at 100% 100%,var(--hover-tint) 0%,color-mix(in srgb,var(--hover-tint) 48%,transparent) 36%,transparent 77%); opacity:0; transition:opacity 260ms ease-out; }
+@media(hover:hover) and (pointer:fine) {
+ .page-main .services-section .service-hitarea:hover .direction-card::before {opacity:1}
+ .page-main .services-section .service-hitarea:hover .direction-card {box-shadow:0 14px 28px #41546b42,0 2px 7px #52657928,inset 0 1px 4px #ffffff90;animation:none}
+}
+.page-main .services-section .direction-card:focus-visible::before {opacity:1}
+.page-main .services-section .direction-card:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.page-main .services-section .direction-card::before{transition:none}}
+
+/* Утверждённый фон блока «Обо мне» и соседних этапов. */
+.gd-portrait-zone { background:linear-gradient(51.24deg, #C1CDD7 1.14%, #FAFFFF 100.33%); }
+
+/* Геометрия только раздела услуг — по утверждённой Figma-пробе. */
+.page-main .services-section.container{width:min(1220px,calc(100% - 112px));max-width:1220px;margin-inline:auto;padding-inline:0;box-sizing:border-box}
+.page-main .services-section .directions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;width:100%;max-width:none}
+.page-main .services-section .service-hitarea{grid-column:auto;min-width:0;width:100%;max-width:none}
+.page-main .services-section .direction-card{width:100%;max-width:none;min-width:0;box-sizing:border-box;padding:20px;gap:0}
+.page-main .services-section .direction-copy{padding:22px 4px 0;min-width:0;max-width:none}
+.page-main .services-section .direction-art{display:block;width:100%;max-width:none;height:auto;aspect-ratio:4/3;object-fit:cover}
+.page-main .services-section .direction-arrow{position:static;align-self:flex-end;margin-top:8px}
+@media(max-width:1000px){.page-main .services-section.container{width:calc(100% - 64px)}.page-main .services-section .directions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.page-main .services-section.container{width:calc(100% - 40px)}.page-main .services-section .directions-grid{grid-template-columns:1fr;gap:16px}.page-main .services-section .direction-card{padding:16px}.page-main .services-section .direction-copy{padding:19px 3px 0}}
+
+/* Заголовки на светлых поверхностях — в тоне ночного фона. */
+.page-main :is(.services-section,.gd-portrait-zone) :is(h1,h2,h3,h4) { color:#173c70; }
+
+/* Надписи над заголовками: тот же шрифт и оформление, что у «Когда обращаются». */
+.page-main :is(.task-kicker,.services-eyebrow,.featured-eyebrow,.section-kicker,.pricing-preview-eyebrow,.contact-kicker) {
+  font-family:'Ysabeau Infant',sans-serif;
+  font-size:24px;
+  font-weight:400;
+  line-height:1.2;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-synthesis:none;
+}
+
+/* Текст на светлых фонах, кроме карточек услуг. */
+.page-main .services-section > .services-eyebrow,
+.page-main .services-section .section-heading > p,
+.page-main .gd-portrait-zone p,
+.page-main .gd-portrait-zone .process-number { color:#173c70; }
+
+/* Основные пояснения и ссылка на будущую страницу «Обо мне». */
+.page-main :is(.hero-lead,.task-intro,.services-intro,.featured-subtitle) {font-size:20px}
+.page-main .about-layout p:not(.section-kicker),
+.page-main .process-row p,
+.page-main .pricing-preview-copy p:not(.pricing-preview-eyebrow),
+.page-main .contact-preview p:not(.contact-kicker) {font-size:20px}
+.about-more {display:flex;justify-content:flex-end;align-items:center;gap:10px;width:fit-content;margin:30px 0 0 auto;color:#173c70;font-size:20px;text-decoration:none}
+.about-more:hover {text-decoration:underline;text-underline-offset:4px}
+.about-more span {font-size:1.3em;line-height:1}
+
+/* Межстрочный интервал основного поясняющего текста. */
+.page-main :is(.hero-lead,.task-intro,.services-intro,.featured-subtitle),
+.page-main .about-layout p:not(.section-kicker),
+.page-main .process-row p,
+.page-main .pricing-preview-copy p:not(.pricing-preview-eyebrow),
+.page-main .contact-preview p:not(.contact-kicker) {line-height:1.2}

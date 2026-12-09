@@ -1,0 +1,20 @@
+/* Новая типографика применяется только к этому черновику главной. */
+body{font:400 18px/1.51 Marmelad,sans-serif;font-synthesis:none}
+h1,h2,h3,h4,.hero-art,.task-kicker,.services-eyebrow,.featured-eyebrow,.section-kicker,.pricing-preview-eyebrow,.contact-kicker{font-family:'Ysabeau Infant',sans-serif;font-weight:400;font-synthesis:none}
+h1,h2,.hero h1{font-size:54px;line-height:1.1;letter-spacing:0}
+.hero h1{margin:0 0 24px}.hero h1 span{display:block;color:var(--accent-websites);white-space:nowrap}.hero h1{color:var(--heading)}
+.header-cta,.button,.directions a,.task-choice,.menu-toggle,.ticker-toggle{font-family:Marmelad,sans-serif;font-weight:400;font-synthesis:none}
+.task-kicker,.services-eyebrow,.featured-eyebrow,.section-kicker,.pricing-preview-eyebrow,.contact-kicker{font-size:24px;line-height:1.2;letter-spacing:2px}
+.process-list strong{font-family:'Ysabeau Infant',sans-serif;font-weight:400}.process-list small{font-family:Marmelad,sans-serif;font-weight:400}
+.section-heading{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:32px;margin:0 0 38px}.section-heading h2,.section-heading p{margin:0;max-width:100%}.section-heading p{font-size:21px;line-height:1.4}.services-intro{color:#185378}.featured-subtitle{color:var(--accent-websites)}
+.direction-card{padding:26px 26px 58px;gap:24px}.direction-copy{display:flex;flex-direction:column;flex:1;min-width:0}.direction-copy h3{font-size:30px;line-height:1.18;margin:0 0 14px}.direction-copy p{font-size:18px;line-height:1.38;margin:0 0 26px}.direction-copy ul{margin:auto 0 0;padding:20px 0 0 21px;border-top:1px solid rgba(205,221,240,.3);font-size:16px;line-height:1.38}.direction-copy li+li{margin-top:9px}.direction-copy li::marker{color:var(--direction-accent)}
+.ticker{display:flex;align-items:center;gap:20px;padding:12px 0 25px}.ticker-window{overflow:hidden;min-width:0;flex:1}.ticker-track{display:flex;width:max-content;animation:ticker-scroll 75s linear infinite}.ticker-track span{flex:none;padding-right:24px;white-space:nowrap;color:var(--accent-websites);font:400 24px/1.2 'Ysabeau Infant',sans-serif;letter-spacing:2px}.ticker.is-paused .ticker-track{animation-play-state:paused}.ticker-toggle{flex:none;color:var(--text);border:1px solid var(--border-base);border-radius:8px;background:transparent;padding:8px 10px;cursor:pointer;font-size:14px}.ticker-toggle:focus-visible{outline:3px solid var(--accent-content);outline-offset:3px}@keyframes ticker-scroll{to{transform:translateX(-50%)}}
+@media(max-width:1100px){.hero h1 span{white-space:normal}.hero h1{font-size:clamp(38px,4.8vw,54px)}}
+@media(max-width:760px){h1,h2,.hero h1{font-size:clamp(36px,8vw,48px)}.section-heading{grid-template-columns:1fr;gap:16px;margin-bottom:28px}.section-heading p{font-size:20px}.direction-card{padding:20px 20px 58px}.direction-copy h3{font-size:28px}.ticker{align-items:flex-start;flex-direction:column;gap:10px}.ticker-window{width:100%}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;width:auto}.ticker-track span{white-space:normal}.ticker-track span[aria-hidden]{display:none}.ticker-toggle{display:none}}
+/* Портрет и текст блока «Обо мне». */
+.about-layout img{width:70%;justify-self:center}
+.about-layout p{font-family:'Ysabeau Infant',sans-serif;font-weight:400}
+/* Единая гарнитура для всего текста главной, включая кнопки и этапы. */
+body,body button,body input,body select,body textarea,body a,body h1,body h2,body h3,body h4,body p,body li,body summary,body summary *,body .directions a,body .task-choice,body .button,body .header-cta{font-family:'Ysabeau Infant',sans-serif}
+body .menu-toggle,body .ticker-toggle,body .portfolio-section h3 span,body .process-list small{font-family:'Ysabeau Infant',sans-serif}

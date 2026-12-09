@@ -1,0 +1,13 @@
+/* Единый фон секций в цвет верхнего меню. */
+body,.header,.page-main,.gd-intro-zone,.gd-portfolio-zone,.gd-portrait-zone,.gd-final-zone {background:#021037}
+.page-main .services-section::before {background:#021037}
+.page-main :is(.services-section,.gd-portrait-zone) :is(h1,h2,h3,h4) {color:var(--heading)}
+.page-main .services-section .direction-card h3 {color:var(--gd-ink)}
+.page-main .services-section > .services-eyebrow,.page-main .services-section .section-heading > p,.page-main .gd-portrait-zone p,.page-main .gd-portrait-zone .process-number,.page-main .gd-portrait-zone .about-more {color:var(--text)}
+
+/* Каждое прежнее межстрочное расстояние уменьшено на 20%. */
+.page-main .hero h1 {line-height:.84}
+.page-main h2 {line-height:.88}
+.page-main h3 {line-height:.92}
+.page-main .services-section .direction-copy h3 {line-height:.88}
+.page-main h4 {line-height:.96}
